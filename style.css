@@ -1,0 +1,51 @@
+:root{
+    --cor-fundo: rgb(25, 0, 40) ;      /* Roxo quase preto */
+    --cor-principal: #4a0072 ;         /* Roxo vibrante escuro */
+    --cor-secundaria: #31004a;         /* Violeta bem escuro */
+    --cor-destaque: #ffffff;           /* Branco */
+    --cor-texto: #F3E5F5;              /* Lilás bem claro (ótimo para leitura) */
+}
+
+.vt323-regular {
+  font-family: "VT323", monospace;
+  font-weight: 400;
+  font-style: normal;
+}
+
+body {
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: "VT323", monospace;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.caixa-principal{
+    background-color: var(--cor-principal);
+    width: 90%;
+    max-width: 600px;
+    text-align: center;
+    padding: 20px;
+}
+
+h1{
+    color: var(--cor-destaque);
+}
+
+button {
+    background-color: var(--cor-secundaria);
+    color: var(--cor-texto);
+    border: none;
+    border-radius: 15px;
+    padding: 15px;
+    transition: background-color 0.3s;
+}
+
+button:hover{
+    background-color: var(--cor-destaque);
+    color: var(--cor-principal);
+}
